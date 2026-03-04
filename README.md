@@ -210,8 +210,12 @@ This project strengthened practical skills in:
 ---
 
 ## 📷 Dashboard Preview
+<img width="1366" height="768" alt="Screenshot 2026-03-04 153357" src="https://github.com/user-attachments/assets/695d1e1c-5b9e-4bd4-9d6c-9a936abb1ed4" />
+<img width="1366" height="768" alt="Screenshot 2026-03-04 212632" src="https://github.com/user-attachments/assets/b8680c96-0ae1-462f-9659-2f72f0158063" />
 
-*(Add dashboard screenshots here)*
+
+<img width="1366" height="768" alt="Screenshot 2026-02-23 092942" src="https://github.com/user-attachments/assets/07c0752c-866c-4921-b40c-da99f10db1cd" />
+<img width="1366" height="768" alt="Screenshot 2026-03-04 212659" src="https://github.com/user-attachments/assets/598ed477-eda4-4ba8-a4e6-0dd39f8b406d" />
 
 ---
 
