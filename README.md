@@ -284,14 +284,6 @@ This project demonstrates proficiency in:
 
 ---
 
-# 📷 Dashboard Preview
-
-```
-
-
-
----
-
 # 📁 Repository Structure
 
 ```
