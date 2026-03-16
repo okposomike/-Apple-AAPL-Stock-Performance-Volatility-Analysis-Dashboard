@@ -287,14 +287,14 @@ This project demonstrates proficiency in:
 # 📁 Repository Structure
 
 ```
-AAPL-Stock-Performance-Analysis
+apple_project_
 │
 ├── Dataset
-│   ├── aapl_master_enriched.csv
-│   └── aapl_quarterly_summary.csv
+│   ├── raw_dataset
+│   
 │
 ├── Dashboard
-│   └── AAPL_Stock_Analysis.pbix
+│   └── Apple_project_pbix
 │
 ├── Images
 │   └── Dashboard Screenshots
